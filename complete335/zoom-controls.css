@@ -1,0 +1,5 @@
+/* Enlarge uses nearly the whole screen; + grows the actual vector image. */
+#zoom,#pzoom{width:98vw;max-width:none;height:96vh;max-height:96vh;overflow:hidden;padding:0}
+#zoomImage,#pzimage{width:100%;height:calc(96vh - 76px);max-width:none;max-height:none;overflow:auto;touch-action:pan-x pan-y pinch-zoom;-webkit-overflow-scrolling:touch;text-align:left;background:white}
+#zoomImage>svg,#pzimage>svg{width:100%;height:auto;max-width:none;max-height:none;display:block}
+.image-zoom-controls{display:flex;align-items:center;gap:8px}.image-zoom-controls span{font-size:14px;min-width:45px;text-align:center}.image-zoom-controls button{min-width:40px}
